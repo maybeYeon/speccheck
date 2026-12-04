@@ -1,16 +1,34 @@
 {
- "updated": "2026-12-04 05:50 KST",
+ "updated": "2026-12-04 19:30 KST",
  "source": "공공데이터포털 공공기관 채용정보 (재정경제부)",
  "count": 150,
  "postings": [
   {
-   "inst": "국립암센터",
-   "title": "2027년도 상반기 국립암센터 전공의(레지던트 1년차) 모집 공고",
-   "region": "경기",
+   "inst": "강원대학교치과병원",
+   "title": "계약직 (1년)치과위생사 모집공고",
+   "region": "강원",
    "type": "비정규직",
    "ncs": "보건.의료",
    "end": "20261204",
-   "url": "https://ncc.re.kr/boardView.ncc?uri=notice06&ntcId=8958&searchKey=total&searchValue=&pageNum=1"
+   "url": "http://www.knudh.or.kr"
+  },
+  {
+   "inst": "강원대학교치과병원",
+   "title": "계약직(경비직) 직원모집 공고",
+   "region": "강원",
+   "type": "무기계약직,비정규직",
+   "ncs": "경비.청소",
+   "end": "20261204",
+   "url": "http://www.knudh.or.kr"
+  },
+  {
+   "inst": "한전KPS(주)",
+   "title": "한전KPS(주) 고리2사업처 '26년도 단기노무원 통합 4차 채용공고",
+   "region": "부산",
+   "type": "비정규직",
+   "ncs": "환경.에너지.안전",
+   "end": "20261208",
+   "url": "http://www.kps.co.kr"
   },
   {
    "inst": "경북대학교병원",
@@ -31,49 +49,31 @@
    "url": "http://www.pola.or.kr"
   },
   {
-   "inst": "한국도로공사",
-   "title": "한국도로공사 담양지사 기간제근로자(상황관리원) 채용공고",
-   "region": "전남광주",
-   "type": "비정규직",
-   "ncs": "환경.에너지.안전",
-   "end": "20261208",
-   "url": "https://www.ex.co.kr"
+   "inst": "부산대학교치과병원",
+   "title": "2027년도 치과의사전공의(레지던트) 추가모집공고",
+   "region": "경남",
+   "type": "정규직",
+   "ncs": "보건.의료",
+   "end": "20261209",
+   "url": "https://www.pnudh.co.kr/pnudh/board/view.do?cmnx=29&idx=541"
   },
   {
-   "inst": "주택관리공단(주)",
-   "title": "계약직 채용공고(주택관리공단 경기남부지사)",
-   "region": "경기",
-   "type": "비정규직",
-   "ncs": "경영.회계.사무,사회복지.종교",
-   "end": "20261208",
-   "url": "www.kohom.or.kr"
-  },
-  {
-   "inst": "주택관리공단(주)",
-   "title": "채용형 인턴 채용공고(주택관리공단 서울지사)",
+   "inst": "서울대학교치과병원",
+   "title": "2027년도 치과의사전공의(레지던트 1년차) 추가모집 공고",
    "region": "서울",
-   "type": "청년인턴(채용형)",
-   "ncs": "건설,기계,전기.전자,환경.에너지.안전",
-   "end": "20261208",
-   "url": "www.kohom.or.kr"
+   "type": "정규직",
+   "ncs": "보건.의료",
+   "end": "20261209",
+   "url": "https://www.snudh.org/portal/blindEmpmn/view.do?menuNo=29060340&empSeq=6685"
   },
   {
-   "inst": "근로복지공단",
-   "title": "[경산지사] 공무직(보험가입조사원) 채용 공고",
-   "region": "경북",
-   "type": "무기계약직",
-   "ncs": "경영.회계.사무",
-   "end": "20261208",
-   "url": "https://www.comwel.or.kr/recruit/hp/main.do"
-  },
-  {
-   "inst": "학교법인한국폴리텍",
-   "title": "한국폴리텍대학 구미캠퍼스 업무직(대학운영직_운전원) 채용 공고",
-   "region": "경북",
-   "type": "무기계약직",
-   "ncs": "운전.운송",
-   "end": "20261208",
-   "url": "https://www.kopo.ac.kr/gumi/board.do?menu=4944&mode=view&post=792011"
+   "inst": "강원대학교치과병원",
+   "title": "2027년도 치과의사전공의(레지던트) 추가모집 공고",
+   "region": "강원",
+   "type": "정규직",
+   "ncs": "보건.의료",
+   "end": "20261209",
+   "url": "https://www.knudh.or.kr/contents.asp?page=42&kind=2&IDX=10423"
   },
   {
    "inst": "제주대학교병원",
@@ -292,13 +292,22 @@
    "url": "https://kead-with.careerlink.kr/"
   },
   {
+   "inst": "근로복지공단",
+   "title": "[근로복지공단] 공무직(근로자정보입력원) 및 기간제(사무원, 퇴직연금운영요원) 채용 공고",
+   "region": "울산",
+   "type": "무기계약직,비정규직",
+   "ncs": "경영.회계.사무",
+   "end": "20261211",
+   "url": "https://www.comwel.or.kr/recruit/hp/main.do"
+  },
+  {
    "inst": "학교법인한국폴리텍",
    "title": "한국폴리텍대학 대전캠퍼스 업무직(대학운영직_경비원) 채용 공고",
    "region": "대전",
    "type": "무기계약직",
    "ncs": "경비.청소",
    "end": "20261211",
-   "url": "."
+   "url": "https://www.kopo.ac.kr/daejeon/board.do?menu=10536&mode=view&post=792298"
   },
   {
    "inst": "한국도로공사",
@@ -355,78 +364,6 @@
    "url": "https://snubh.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274207"
   },
   {
-   "inst": "국립공원공단",
-   "title": "2027년 지리산생태탐방원 국립공원지킴이 모집",
-   "region": "전남광주",
-   "type": "비정규직",
-   "ncs": "환경.에너지.안전",
-   "end": "20261211",
-   "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020136"
-  },
-  {
-   "inst": "근로복지공단",
-   "title": "[근로복지공단] 2027년 의료직(간호사) 채용 공고",
-   "region": "대구,인천,대전,경기,강원,전남광주,경남",
-   "type": "정규직",
-   "ncs": "보건.의료",
-   "end": "20261211",
-   "url": "https://www.comwel.or.kr/recruit/hp/main.do"
-  },
-  {
-   "inst": "한국보훈복지의료공단",
-   "title": "[부산보훈병원] 청년인턴(체험형-일반) 긴급채용공고",
-   "region": "부산",
-   "type": "청년인턴(체험형)",
-   "ncs": "보건.의료",
-   "end": "20261211",
-   "url": "https://www.bohun.or.kr/busan/na/ntt/selectNttInfo.do?mi=33215&bbsId=1158&bbsSysId=busan&nttSn=191854"
-  },
-  {
-   "inst": "한국보훈복지의료공단",
-   "title": "[부산보훈병원] 전문의(피부과) 긴급채용공고",
-   "region": "부산",
-   "type": "비정규직",
-   "ncs": "보건.의료",
-   "end": "20261211",
-   "url": "https://www.bohun.or.kr/busan/na/ntt/selectNttInfo.do?mi=33215&bbsId=1158&bbsSysId=busan&nttSn=191853"
-  },
-  {
-   "inst": "한국보훈복지의료공단",
-   "title": "[부산보훈병원] 전문의(영상의학과) 긴급채용공고",
-   "region": "부산",
-   "type": "비정규직",
-   "ncs": "보건.의료",
-   "end": "20261211",
-   "url": "https://www.bohun.or.kr/busan/na/ntt/selectNttInfo.do?mi=33215&bbsId=1158&bbsSysId=busan&nttSn=191852"
-  },
-  {
-   "inst": "근로복지공단",
-   "title": "[안산병원] 별정직 의사(직업환경의학과) 채용 공고",
-   "region": "경기",
-   "type": "정규직",
-   "ncs": "보건.의료",
-   "end": "20261211",
-   "url": "https://www.comwel.or.kr/recruit/hp/main.do"
-  },
-  {
-   "inst": "한국보훈복지의료공단",
-   "title": "[부산보훈병원] 계약직 보건직(임상병리사-단시간), 업무지원직(간병지원 및 환자이송) 긴급채용공고",
-   "region": "부산",
-   "type": "비정규직",
-   "ncs": "보건.의료",
-   "end": "20261211",
-   "url": "https://www.bohun.or.kr/busan/na/ntt/selectNttInfo.do?mi=33215&bbsId=1158&bbsSysId=busan&nttSn=191851"
-  },
-  {
-   "inst": "근로복지공단",
-   "title": "[안산병원] 별정직 의사(병동당직의) 채용 공고",
-   "region": "경기",
-   "type": "정규직",
-   "ncs": "보건.의료",
-   "end": "20261211",
-   "url": "https://www.comwel.or.kr/recruit/hp/main.do"
-  },
-  {
    "inst": "학교법인한국폴리텍",
    "title": "한국폴리텍대학 창원캠퍼스 행정지원직(사무직원 휴직 대체인력) 채용 공고",
    "region": "경남",
@@ -452,6 +389,96 @@
    "ncs": "운전.운송",
    "end": "20261213",
    "url": "https://www.kopo.ac.kr/board.do?menu=10523&mode=view&post=792155"
+  },
+  {
+   "inst": "국립공원공단",
+   "title": "[내장산생태탐방원] 2027년 내장산생태탐방원 국립공원지킴이 모집 공고",
+   "region": "전북",
+   "type": "비정규직",
+   "ncs": "경비.청소,환경.에너지.안전",
+   "end": "20261214",
+   "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020144"
+  },
+  {
+   "inst": "한국교육과정평가원",
+   "title": "2027년 1월 한국교육과정평가원 비정규직원 모집 공고",
+   "region": "충북",
+   "type": "비정규직",
+   "ncs": "경영.회계.사무,교육.자연.사회과학",
+   "end": "20261214",
+   "url": "https://www.kice.re.kr/boardCnts/view.do?boardID=10028&boardSeq=5103622&lev=0&m=0503&searchType=S&statusYN=W&page=1&s=kice"
+  },
+  {
+   "inst": "한국보훈복지의료공단",
+   "title": "[광주보훈병원] 계약직 업무지원직(고객지원_간병지원) 직원 채용 공고",
+   "region": "전남광주",
+   "type": "비정규직",
+   "ncs": "보건.의료",
+   "end": "20261214",
+   "url": "https://www.bohun.or.kr/gwangju/na/ntt/selectNttInfo.do?mi=32890&bbsId=1158&bbsSysId=gwangju&nttSn=192001"
+  },
+  {
+   "inst": "한국보훈복지의료공단",
+   "title": "[광주보훈병원] 계약직 보건직(방사선사), 기능직(간호조무사) 직원 채용 공고",
+   "region": "전남광주",
+   "type": "비정규직",
+   "ncs": "보건.의료",
+   "end": "20261214",
+   "url": "https://www.bohun.or.kr/gwangju/na/ntt/selectNttInfo.do?mi=32890&bbsId=1158&bbsSysId=gwangju&nttSn=191999"
+  },
+  {
+   "inst": "국립공원공단",
+   "title": "[국립공원연구원] 2027년 국립공원연구원 국립공원지킴이 모집 공고",
+   "region": "강원,전남광주",
+   "type": "비정규직",
+   "ncs": "경비.청소,환경.에너지.안전",
+   "end": "20261214",
+   "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020143"
+  },
+  {
+   "inst": "한국학중앙연구원",
+   "title": "2027년도 한국학중앙연구원 한국학도서관 문헌정보팀 청년인턴 채용 공고",
+   "region": "경기",
+   "type": "청년인턴(체험형)",
+   "ncs": "교육.자연.사회과학,연구",
+   "end": "20261214",
+   "url": "https://www.aks.ac.kr/cop/bbs/selectBoardArticle.do?nttId=323724&bbsId=BBSMSTR_000000000082"
+  },
+  {
+   "inst": "분당서울대학교병원",
+   "title": "분당서울대학교병원 경력(간호직), 신입(보건직) 직원 채용공고",
+   "region": "경기",
+   "type": "정규직",
+   "ncs": "보건.의료",
+   "end": "20261214",
+   "url": "http://snubh.recruiter.co.kr"
+  },
+  {
+   "inst": "강원대학교치과병원",
+   "title": "계약직(치과위생사)모집공고",
+   "region": "강원",
+   "type": "비정규직",
+   "ncs": "보건.의료",
+   "end": "20261214",
+   "url": "http://www.knudh.or.kr"
+  },
+  {
+   "inst": "강원대학교치과병원",
+   "title": "(무기)계약직(조리원)직원 모집공고",
+   "region": "강원",
+   "type": "무기계약직,비정규직",
+   "ncs": "음식서비스",
+   "end": "20261214",
+   "url": "http://www.knudh.or.kr"
+  },
+  {
+   "inst": "강원대학교치과병원",
+   "title": "정규직(기술직) 직원 모집 공고",
+   "region": "강원",
+   "type": "정규직",
+   "ncs": "기계",
+   "end": "20261214",
+   "url": "http://www.knudh.or.kr"
   },
   {
    "inst": "근로복지공단",
@@ -544,40 +571,13 @@
    "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020137"
   },
   {
-   "inst": "국립중앙의료원",
-   "title": "계약직 병동지원-휴직대체(간호부-감염내과) 채용 재공고",
-   "region": "서울",
+   "inst": "국립공원공단",
+   "title": "[변산반도생태탐방원] 2027년 변산반도생태탐방원 국립공원지킴이 채용",
+   "region": "전북",
    "type": "비정규직",
-   "ncs": "보건.의료",
-   "end": "20261214",
-   "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274193"
-  },
-  {
-   "inst": "한국보훈복지의료공단",
-   "title": "[부산보훈병원] 전문의(내과 및 안과) 긴급채용공고",
-   "region": "부산",
-   "type": "비정규직",
-   "ncs": "보건.의료",
-   "end": "20261214",
-   "url": "https://www.bohun.or.kr/busan/na/ntt/selectNttInfo.do?mi=33215&bbsId=1158&bbsSysId=busan&nttSn=191883"
-  },
-  {
-   "inst": "국립중앙의료원",
-   "title": "업무지원직 병동지원-보훈제한경쟁(간호부) 재공고",
-   "region": "서울",
-   "type": "무기계약직",
-   "ncs": "보건.의료",
-   "end": "20261214",
-   "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274103"
-  },
-  {
-   "inst": "국립중앙의료원",
-   "title": "업무지원직 콜센터 매니저(원무팀) 재공고",
-   "region": "서울",
-   "type": "무기계약직",
-   "ncs": "보건.의료",
-   "end": "20261214",
-   "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274102"
+   "ncs": "경비.청소,환경.에너지.안전",
+   "end": "20261215",
+   "url": "https://www.knps.or.kr/front/portal/recruit/recruitDtl.do?menuNo=7070064&emplyId=EMPM020142"
   },
   {
    "inst": "서울대학교치과병원",
@@ -641,24 +641,6 @@
    "ncs": "경영.회계.사무,환경.에너지.안전",
    "end": "20261215",
    "url": "https://kins.recruiter.co.kr"
-  },
-  {
-   "inst": "한국문학번역원",
-   "title": "2027년도 제1차 한국문학번역원 NCS기반 공개채용 공고",
-   "region": "서울",
-   "type": "정규직,무기계약직,비정규직,청년인턴(체험형)",
-   "ncs": "사업관리,경영.회계.사무,교육.자연.사회과학,문화.예술.디자인.방송,건설",
-   "end": "20261215",
-   "url": "https://ltikorea.recruiter.co.kr/career/home"
-  },
-  {
-   "inst": "국립해양생물자원관",
-   "title": "2027년 제1차 신규직원(일반직, 공무직, 기간제) 제한경쟁 채용",
-   "region": "충남",
-   "type": "정규직,무기계약직,비정규직,청년인턴(체험형)",
-   "ncs": "사업관리,경영.회계.사무,교육.자연.사회과학,문화.예술.디자인.방송,경비.청소,음식서비스,기계,전기.전자,정보통신,환경.에너지.안전,연구",
-   "end": "20261215",
-   "url": "https://mabik.recruiter.co.kr"
   },
   {
    "inst": "한국보훈복지의료공단",
@@ -794,105 +776,6 @@
    "ncs": "경영.회계.사무,기계,화학,섬유.의복,전기.전자,환경.에너지.안전",
    "end": "20261216",
    "url": "https://kfi.or.kr/portal/bbs/B0000037/view.do?nttId=57772&menuNo=500065&pageIndex=1"
-  },
-  {
-   "inst": "국립중앙의료원",
-   "title": "업무지원직 청소(시설팀-인력풀제) 채용 공고",
-   "region": "서울",
-   "type": "무기계약직",
-   "ncs": "보건.의료",
-   "end": "20261216",
-   "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274096"
-  },
-  {
-   "inst": "국립중앙의료원",
-   "title": "업무지원직 병동지원(간호부-인력풀제) 채용 공고",
-   "region": "서울",
-   "type": "무기계약직",
-   "ncs": "보건.의료",
-   "end": "20261216",
-   "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274093"
-  },
-  {
-   "inst": "국립중앙의료원",
-   "title": "무기계약직 작업치료사(재활의학과) 채용 공고",
-   "region": "서울",
-   "type": "무기계약직",
-   "ncs": "보건.의료",
-   "end": "20261216",
-   "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273771"
-  },
-  {
-   "inst": "한국방송통신전파진흥원",
-   "title": "한국방송통신전파진흥원 시니어인턴 채용 공고",
-   "region": "서울",
-   "type": "비정규직",
-   "ncs": "운전.운송,정보통신",
-   "end": "20261216",
-   "url": "https://www.kca.kr/boardList.do?boardId=CAREERS&pageId=www48"
-  },
-  {
-   "inst": "한국방송통신전파진흥원",
-   "title": "한국방송통신전파진흥원 촉탁계약직 채용 공고",
-   "region": "서울,부산,대구,대전,강원,전북,전남광주,제주",
-   "type": "비정규직",
-   "ncs": "운전.운송,기계,정보통신",
-   "end": "20261216",
-   "url": "https://www.kca.kr/boardList.do?boardId=CAREERS&pageId=www48"
-  },
-  {
-   "inst": "한국한의약진흥원",
-   "title": "한국한의약진흥원 2026년도 제4차 채용(육아휴직대체 계약직 및 사회형평적(장애인)청년인턴)",
-   "region": "서울,경북",
-   "type": "비정규직,청년인턴(체험형)",
-   "ncs": "경영.회계.사무,보건.의료,전기.전자,연구",
-   "end": "20261216",
-   "url": "https://nikom.recruiter.co.kr/career/jobs/136221"
-  },
-  {
-   "inst": "대한적십자사",
-   "title": "[강원혈액원] 2027년 한시적근로자(운전원) 채용 공고",
-   "region": "강원",
-   "type": "비정규직",
-   "ncs": "운전.운송",
-   "end": "20261216",
-   "url": "https://www.redcross.or.kr/redrecruit"
-  },
-  {
-   "inst": "대한적십자사",
-   "title": "[강원혈액원] 2027년 대체인력(임상병리사) 채용 공고",
-   "region": "강원",
-   "type": "비정규직",
-   "ncs": "보건.의료",
-   "end": "20261216",
-   "url": "https://www.redcross.or.kr/redrecruit"
-  },
-  {
-   "inst": "국립중앙의료원",
-   "title": "기술직 6급 전산행정(정보보호팀) 채용 공고",
-   "region": "서울",
-   "type": "정규직",
-   "ncs": "보건.의료,정보통신",
-   "end": "20261216",
-   "url": "https://nmc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274151"
-  },
-  {
-   "inst": "대한적십자사",
-   "title": "[강원혈액원] 2027년 한시적근로자(사무보조) 채용 공고",
-   "region": "강원",
-   "type": "비정규직",
-   "ncs": "경영.회계.사무",
-   "end": "20261216",
-   "url": "https://www.redcross.or.kr/redrecruit"
-  },
-  {
-   "inst": "한국지식재산보호원",
-   "title": "[한국지식재산보호원] 2026년도 제12차 인력채용",
-   "region": "서울",
-   "type": "비정규직",
-   "ncs": "경영.회계.사무,법률.경찰.소방.교도.국방",
-   "end": "20261216",
-   "url": "https://koipa.recruiter.co.kr/"
   },
   {
    "inst": "한국보훈복지의료공단",
@@ -1210,31 +1093,112 @@
    "url": "https://www.kistep.re.kr/board.es?mid=a10405020000&bid=0026&list_no=94938&act=view"
   },
   {
-   "inst": "대한적십자사",
-   "title": "대전세종충남혈액원 비정규직 초단시간 간호사 채용 공고",
-   "region": "대전",
+   "inst": "서울대학교병원",
+   "title": "서울대학교병원 블라인드 직원채용 (대체근로자) 공고 (장애인 특별우대)",
+   "region": "서울",
    "type": "비정규직",
    "ncs": "보건.의료",
-   "end": "20261217",
-   "url": "https://www.redcross.or.kr/redrecruit"
+   "end": "20261218",
+   "url": "https://recruit.snuh.org/joining/recruit/view.do?notice_type=E&recruit_id=26153"
   },
   {
-   "inst": "대한적십자사",
-   "title": "대전세종충남혈액원 비정규직 육아휴직 대체 임상병리사 채용 공고",
-   "region": "대전",
+   "inst": "한국수목원정원관리원",
+   "title": "국립백두대간수목원 2027년 제1차 기간제근로자 채용 공고",
+   "region": "경북",
+   "type": "비정규직",
+   "ncs": "경영.회계.사무,농림어업",
+   "end": "20261218",
+   "url": "https://www.koagi.or.kr/www/user/bbs/BD_selectBbs.do?q_bbsSn=1009&q_clsfNo=&q_bbsDocNo=20261204180453691&q_searchKeyTy=&q_searchVal=&q_currPage=1&q_sortName=&q_sortOrder=&q_rowPerPage=10"
+  },
+  {
+   "inst": "충남대학교병원",
+   "title": "[세종] 2026년 12월 비정규직(계약직, 업무지원계약직, 보조금계약직) 직원 채용공고",
+   "region": "세종",
    "type": "비정규직",
    "ncs": "보건.의료",
-   "end": "20261217",
-   "url": "https://www.redcross.or.kr/redrecruit"
+   "end": "20261218",
+   "url": "https://cnuhinsa.recruiter.co.kr/career/home"
   },
   {
-   "inst": "한전KPS(주)",
-   "title": "한전KPS(주) 광양사업소 '26년도 단기노무원 채용",
+   "inst": "축산물품질평가원",
+   "title": "2026년 하반기 2차 기간제 근로자 채용공고",
+   "region": "경기",
+   "type": "비정규직",
+   "ncs": "농림어업",
+   "end": "20261218",
+   "url": "https://www.ekape.or.kr/board/view.do?menuId=menu138147&boardNo=873&dmlType=SELECT&pageIndex=1&pageUnit=10&categoryNo=&tabIndex=&searchCondition=SUBJECT&searchKeyword="
+  },
+  {
+   "inst": "한국수자원공사",
+   "title": "[한국수자원공사] 충남중부권지사 논산수도센터 특수직(기술관리_건설사업) 채용 공고(재공고)",
+   "region": "충남",
+   "type": "비정규직",
+   "ncs": "사업관리,건설,기계,전기.전자,정보통신,환경.에너지.안전",
+   "end": "20261218",
+   "url": "https://k-water.recruiter.co.kr/"
+  },
+  {
+   "inst": "대한법률구조공단",
+   "title": "범죄피해자 국선전담 계약직 소속변호사 신규채용 공고",
+   "region": "경기,강원,전북,전남광주,경북,경남",
+   "type": "비정규직",
+   "ncs": "법률.경찰.소방.교도.국방",
+   "end": "20261218",
+   "url": "https://klac.or.kr/notification/hireNotice/selectHireNoticeView.do?boardCode=241&contentId=AD_0000171249"
+  },
+  {
+   "inst": "재단법인 한국자활복지개발원",
+   "title": "2026년 제4차 한국자활복지개발원 직원채용 공고",
+   "region": "서울,충북",
+   "type": "정규직,무기계약직,비정규직",
+   "ncs": "사업관리,경영.회계.사무,교육.자연.사회과학,사회복지.종교,경비.청소,정보통신",
+   "end": "20261218",
+   "url": "https://kdissw.or.kr/board.es?mid=a10501020000&bid=0004#content"
+  },
+  {
+   "inst": "한국환경공단",
+   "title": "한국환경공단 국가물산업클러스터 인재창업육성부 기간제 근로자(촉탁 다급) 채용 공고",
+   "region": "대구",
+   "type": "비정규직",
+   "ncs": "경영.회계.사무,교육.자연.사회과학,환경.에너지.안전",
+   "end": "20261218",
+   "url": "https://www.keco.or.kr/web/lay1/bbs/S1T1205C1207/A/22/view.do?article_seq=101050&cpage=1&rows=10&condition=&keyword="
+  },
+  {
+   "inst": "(주)한국가스기술공사",
+   "title": "광주전남지사 기간제 계약직(육아휴직 대체인력) 채용 공고",
    "region": "전남광주",
    "type": "비정규직",
-   "ncs": "전기.전자,환경.에너지.안전",
-   "end": "20261217",
-   "url": "https://www.kps.co.kr"
+   "ncs": "기계,전기.전자,환경.에너지.안전",
+   "end": "20261218",
+   "url": "https://kogastech.recruiter.co.kr"
+  },
+  {
+   "inst": "대외경제정책연구원",
+   "title": "대외경제정책연구원(KIEP) 청년인턴(학술정보팀) 채용 공고",
+   "region": "세종",
+   "type": "청년인턴(체험형)",
+   "ncs": "경영.회계.사무",
+   "end": "20261218",
+   "url": "https://kiep.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=274461"
+  },
+  {
+   "inst": "경북대학교치과병원",
+   "title": "2026년 제16차 청년인턴(장애인 제한경쟁-행정지원) 채용 공고",
+   "region": "대구",
+   "type": "청년인턴(체험형)",
+   "ncs": "보건.의료",
+   "end": "20261218",
+   "url": "www.knudh.kr"
+  },
+  {
+   "inst": "한국수자원공사",
+   "title": "[한국수자원공사] (2차 재공고) 동두천수도지사 단기계약근로자(수탁운영_지방상수도 시설운영) 채용 공고(휴직 대체인력)",
+   "region": "경기",
+   "type": "비정규직",
+   "ncs": "건설,기계,전기.전자,정보통신,환경.에너지.안전",
+   "end": "20261218",
+   "url": "https://k-water.recruiter.co.kr"
   },
   {
    "inst": "국립암센터",
@@ -1318,6 +1282,15 @@
    "url": "https://copyright.recruiter.co.kr/"
   },
   {
+   "inst": "국악방송",
+   "title": "국악방송 직원 채용 공고",
+   "region": "서울,전남광주",
+   "type": "정규직",
+   "ncs": "정보통신",
+   "end": "20261221",
+   "url": "https://www.igbf.kr/gugak_web/?sub_num=762&state=view&idx=332959"
+  },
+  {
    "inst": "한국보훈복지의료공단",
    "title": "[원주보훈요양원] 2026년 제2차 업무지원직(세탁) 공개채용",
    "region": "강원",
@@ -1345,6 +1318,24 @@
    "url": "https://www.kywa.or.kr/about/about05_5_view.jsp?bgubun=&currPage=1&searchText=&searchColumn=&searchTextEn=&bgubun=&no=37037"
   },
   {
+   "inst": "중소기업은행",
+   "title": "IBK기업은행 준정규직(경비(시설관리)) 채용공고",
+   "region": "서울",
+   "type": "무기계약직",
+   "ncs": "경비.청소",
+   "end": "20261221",
+   "url": "https://ibk.incruit.com"
+  },
+  {
+   "inst": "노사발전재단",
+   "title": "노사발전재단 2027-01호 대체직원 채용",
+   "region": "서울",
+   "type": "비정규직",
+   "ncs": "사업관리,경영.회계.사무",
+   "end": "20261222",
+   "url": "https://matchingbank.career.co.kr/jobs/view.asp?id_num=19395295"
+  },
+  {
    "inst": "한국전력국제원자력대학원대학교",
    "title": "[한국전력국제원자력대학원대학교] 공무직원(시설관리원, 운전원) 채용",
    "region": "울산",
@@ -1352,6 +1343,15 @@
    "ncs": "운전.운송,건설,전기.전자",
    "end": "20261223",
    "url": "https://www.kings.ac.kr/cop/bbs/selectBoardArticle.do?bbsId=BBSMSTR_000000000245&nttId=5373"
+  },
+  {
+   "inst": "한국연구재단",
+   "title": "한국연구재단 PM(공공기술단장, 양자기술단장, 에너지·환경단장) 초빙 공고",
+   "region": "대전",
+   "type": "비정규직",
+   "ncs": "사업관리",
+   "end": "20261228",
+   "url": "https://www.nrf.re.kr/page/55?ac=view&searchType=&searchText=&pageNum=1&menuNo=55&boardNo=8&menuTypeCd=MENU_TYPE_02&postNo=287542"
   }
  ]
 }
